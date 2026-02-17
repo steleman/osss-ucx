@@ -502,7 +502,7 @@ HELPER_BITWISE_ATOMIC(XOR, xor, 64)
         ucp_rkey_h r_key;                                               \
         ucp_ep_h ep;                                                    \
                                                                         \
-        get_remote_key_and_addr(t, pe, &r_key, &r_t);                   \
+        get_remote_key_and_addr(ch, t, pe, &r_key, &r_t);               \
         ep = lookup_ucp_ep(ch, pe);                                     \
                                                                         \
         do {                                                            \

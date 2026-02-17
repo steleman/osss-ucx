@@ -34,3 +34,11 @@ See the [license file](./LICENSE).
 
 * [Building](./doc/building.txt)
 * [Running](./doc/running.txt)
+
+## Building on Fedora 41 and 43
+
+This fork of osss-ucx builds and runs on Fedora 41 and Fedora 43. I fixed a few
+bugs that prevented osss-ucx from building.
+
+The build scripts are in the [https://github.com/steleman/osss-ucx/build-scripts/](https://github.com/steleman/osss-ucx/build-scripts/) directory.
+
