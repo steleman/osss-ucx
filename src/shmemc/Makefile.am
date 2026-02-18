@@ -55,11 +55,11 @@ endif # c++
 if ENABLE_CXX
 
 install-cxx-alt:	uninstall-cxx-alt
-	cd $(bindir); \
+	cd $(DESTDIR)/$(bindir); \
 	$(LN_S) oshcxx oshc++
 
 uninstall-cxx-alt:
-	cd $(bindir); \
+	cd $(DESTDIR)/$(bindir); \
 	$(RM) oshc++
 
 else
@@ -74,11 +74,11 @@ endif # c++
 # create alternate name for launcher
 #
 install-run-alt:	uninstall-run-alt
-	cd $(bindir); \
+	cd $(DESTDIR)/$(bindir); \
 	$(LN_S) oshrun oshexec
 
 uninstall-run-alt:
-	cd $(bindir); \
+	cd $(DESTDIR)/$(bindir); \
 	$(RM) oshexec
 
 install-exec-hook:	install-cxx-alt install-run-alt

@@ -8,6 +8,7 @@
 #include "shmemc.h"
 #include "shmem_mutex.h"
 #include "allocator/xmemalloc.h"
+#include "shmem/api.h"
 
 #include <stdio.h>
 #include <sys/types.h>

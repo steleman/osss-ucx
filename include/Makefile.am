@@ -38,7 +38,7 @@ nobase_include_HEADERS  = $(SHMEM_HDRS)
 # these are installed regardless of whether SHMEMX_ enabled
 
 install-data-hook:
-	$(INSTALL_DATA) $(srcdir)/$(SHMEMX_HEADER_C) $(includedir)/shmemx.h
+	$(INSTALL_DATA) $(srcdir)/$(SHMEMX_HEADER_C) $(DESTDIR)/$(includedir)/shmemx.h
 
 uninstall-local:
-	$(RM) $(includedir)/shmemx.h
+	$(RM) $(DESTDIR)/$(includedir)/shmemx.h
